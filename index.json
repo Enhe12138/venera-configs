@@ -199,7 +199,7 @@
         "fileName": "happy.js",
         "key": "happy",
         "version": "1.0.0",
-        "description": "中国大陆及日韩IP无法访问，遇到403可以尝试切换其他地区网络"
+        "description": "中国大陆及日韩IP无法访问，遇到403可尝试切换其他地区网络；本次检查中，m.happymh.com 在 Google/阿里公共 DNS 下没有 A/AAAA 记录（2026-11-11），暂未找到已验证替代地址。"
     },
     {
         "name": "MYCOMIC",
