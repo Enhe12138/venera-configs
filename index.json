@@ -3,12 +3,12 @@
         "name": "拷贝漫画",
         "fileName": "copy_manga.js",
         "key": "copy_manga",
-        "version": "1.4.2"
+        "version": "1.4.3"
     },
     {
         "name": "拷贝漫画(多账号)",
         "fileName": "copy_manga_multi_accounts.js",
-        "key": "copy_manga",
+        "key": "copy_manga_multi_accounts",
         "version": "1.4.1"
     },
     {
@@ -40,7 +40,7 @@
         "name": "紳士漫畫",
         "fileName": "wnacg.js",
         "key": "wnacg",
-        "version": "1.0.6",
+        "version": "1.0.7",
         "description": "[NSFW] 紳士漫畫漫畫源, 不能使用時請嘗試更換URL"
     },
     {
@@ -111,13 +111,13 @@
         "name": "漫蛙吧",
         "fileName": "manwaba.js",
         "key": "manwaba",
-        "version": "1.0.2"
+        "version": "1.0.3"
     },
     {
         "name": "Lanraragi",
         "fileName": "lanraragi.js",
         "key": "lanraragi",
-        "version": "1.1.0"
+        "version": "1.2.0"
     },
     {
         "name": "Komga",
